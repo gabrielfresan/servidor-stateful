@@ -2,6 +2,10 @@ name: Testes do servidor
 on: [push, pull_request]
 jobs:
   testes:
+    if: >-
+      github.actor != 'dependabot[bot]' &&
+      github.event.pull_request.user.login != 'dependabot[bot]' &&
+      !startsWith(github.ref, 'refs/heads/dependabot/')
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
