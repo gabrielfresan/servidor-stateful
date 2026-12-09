@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Carrinho de compras</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/script.js"></script></head>
+<body><main><h1>Carrinho de compras</h1><form id="open"><label>Seu nome<input name="cliente" required autocomplete="given-name"></label><button>Criar sessão</button></form>
+<section id="shop" hidden><h2 id="owner"></h2><details><summary>Identificador da sessão</summary><code id="sid"></code></details>
+<ul id="cart"></ul><form id="items"><label>Produto<input name="produto" required></label><label>Quantidade<input name="quantidade" type="number" min="1" step="1" value="1" required></label><div><button value="POST">Adicionar</button> <button class="secondary" value="DELETE">Remover</button></div></form>
+<button class="secondary" id="refresh">Consultar carrinho</button></section><p id="status" role="status"></p></main></body></html>
