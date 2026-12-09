@@ -8,7 +8,12 @@ Trabalho final de Sistemas Distribuídos · FACOM/UFU · 2026/2
 
 ## Instalação
 
-Use Python 3.11 ou 3.12 e um navegador. Para obter o código, abra o repositório do grupo no GitHub e escolha **Code → Download ZIP**, extraia os arquivos e abra o terminal na pasta que contém este README e `requirements.txt`. Quem já recebeu a pasta extraída pode começar nela. Para colaborar por Git, use **Code → HTTPS**, copie a URL e execute `git clone URL_COPIADA` antes de entrar na pasta clonada.
+Use Python 3.11 ou 3.12 e um navegador. Para obter o código, abra o repositório do grupo no GitHub e escolha **Code → Download ZIP**, extraia os arquivos e abra o terminal na pasta que contém este README e `requirements.txt`. Quem já recebeu a pasta extraída pode começar nela. Para clonar pelo terminal, use uma conta com acesso ao repositório privado e execute os comandos abaixo.
+
+```sh
+git clone https://github.com/gabrielfresan/servidor-stateful.git
+cd servidor-stateful
+```
 
 ### Windows com PowerShell
 
@@ -55,7 +60,7 @@ A suíte cria os próprios clientes e usa arquivos temporários. O teste de falh
 | Suíte completa | `.\.venv\Scripts\python.exe -m pytest -q` | `.venv/bin/python -m pytest -q` |
 | Ver a recuperação real | `.\.venv\Scripts\python.exe -m pytest -s -v tests/test_crash.py::test_crash_between_checkpoints` | `.venv/bin/python -m pytest -s -v tests/test_crash.py::test_crash_between_checkpoints` |
 
-**Resultado observado em Windows, com Python 3.11.15:** 10 testes aprovados. A duração varia por máquina. O workflow [testes.yml](.github/workflows/testes.yml) também prepara a execução em Ubuntu e macOS quando o código estiver no GitHub. Os resultados desses sistemas aparecem na aba **Actions** após a execução.
+**Resultado observado em Windows, com Python 3.11.15:** 10 testes aprovados. A duração varia por máquina. O workflow [testes.yml](.github/workflows/testes.yml) configura a suíte em Windows, Ubuntu e macOS com Python 3.11 e 3.12. Consulte o resultado de cada combinação na aba [Actions](https://github.com/gabrielfresan/servidor-stateful/actions/workflows/testes.yml).
 
 ### O que o teste de queda comprova
 
