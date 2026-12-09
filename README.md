@@ -37,6 +37,8 @@ Abra [o carrinho](http://127.0.0.1:5000/) e deixe o terminal do servidor aberto.
 
 ## Uso no navegador
 
+![Carrinho de Ana com dois livros no Microsoft Edge](docs/evidencias/M5/carrinho.png)
+
 1. Crie uma sessão com o nome Ana. Adicione **livro**, quantidade **2**. O carrinho deve mostrar **livro × 2**.
 2. Abra uma janela anônima, crie a sessão Bia e adicione **mouse**, quantidade **1**. Consulte as duas janelas. Cada cliente deve ver apenas seus itens.
 3. Em Ana, remova uma unidade de livro. Restará uma. Remover a última tira o produto da lista. Remover mais do que existe exibe erro e preserva o estado.
