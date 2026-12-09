@@ -60,7 +60,7 @@ A suíte cria os próprios clientes e usa arquivos temporários. O teste de falh
 | Suíte completa | `.\.venv\Scripts\python.exe -m pytest -q` | `.venv/bin/python -m pytest -q` |
 | Ver a recuperação real | `.\.venv\Scripts\python.exe -m pytest -s -v tests/test_crash.py::test_crash_between_checkpoints` | `.venv/bin/python -m pytest -s -v tests/test_crash.py::test_crash_between_checkpoints` |
 
-**Resultado observado em Windows, com Python 3.11.15:** 10 testes aprovados. A duração varia por máquina. O workflow [testes.yml](.github/workflows/testes.yml) configura a suíte em Windows, Ubuntu e macOS com Python 3.11 e 3.12. Consulte o resultado de cada combinação na aba [Actions](https://github.com/gabrielfresan/servidor-stateful/actions/workflows/testes.yml).
+**Resultado observado em Windows, com Python 3.11.15:** 10 testes aprovados. A duração varia por máquina.
 
 ### O que o teste de queda comprova
 
