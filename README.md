@@ -8,7 +8,7 @@ Trabalho final de Sistemas Distribuídos · FACOM/UFU · 2026/2
 
 ## Instalação
 
-Use Python 3.11 ou 3.12 e um navegador. Para obter o código, abra o repositório do grupo no GitHub e escolha **Code → Download ZIP**, extraia os arquivos e abra o terminal na pasta que contém este README e `requirements.txt`. Quem já recebeu a pasta extraída pode começar nela. Para clonar pelo terminal, use uma conta com acesso ao repositório privado e execute os comandos abaixo.
+Use Python 3.11 ou 3.12 e um navegador. Para obter o código, abra o repositório do grupo no GitHub e escolha **Code → Download ZIP**, extraia os arquivos e abra o terminal na pasta que contém este README e `requirements.txt`. Quem já recebeu a pasta extraída pode começar nela. O repositório é público. Para clonar pelo terminal sem precisar entrar no GitHub, execute os comandos abaixo.
 
 ```sh
 git clone https://github.com/gabrielfresan/servidor-stateful.git
