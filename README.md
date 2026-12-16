@@ -4,7 +4,13 @@ Um cliente coloca dois livros no carrinho. Outro coloca um mouse. O servidor sal
 
 Trabalho final de Sistemas Distribuídos · FACOM/UFU · 2026/2
 
-[Instalação](#instalação) · [Uso no navegador](#uso-no-navegador) · [Testes](#testes) · [API](#api) · [Configuração](#configuração) · [Relatório técnico](docs/relatorio.md)
+[Instalação](#instalação) · [Uso no navegador](#uso-no-navegador) · [Testes](#testes) · [API](#api) · [Configuração](#configuração) · [Documentos da entrega](#documentos-da-entrega)
+
+## Documentos da entrega
+
+- [Relatório técnico final (PDF)](docs/Relatorio_Tecnico_Final_SD.pdf). Apresenta a arquitetura, as evidências dos cinco requisitos e os resultados dos testes de recuperação.
+- [Manual de execução e validação (Word)](docs/Manual_Execucao_Validacao.docx). Traz o roteiro para instalar o projeto e reproduzir os experimentos de sessão, expiração e recuperação. O repositório já é público e está disponível sem convite.
+- [Resumo técnico em Markdown](docs/relatorio.md). Reúne as decisões de implementação e os resultados em uma leitura curta no GitHub.
 
 ## Instalação
 
