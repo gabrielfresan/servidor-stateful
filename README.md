@@ -10,7 +10,6 @@ Trabalho final de Sistemas Distribuídos · FACOM/UFU · 2026/2
 
 - [Relatório técnico final (PDF)](docs/Relatorio_Tecnico_Final_SD.pdf). Apresenta a arquitetura, as evidências dos cinco requisitos e os resultados dos testes de recuperação.
 - [Manual de execução e validação (Word)](docs/Manual_Execucao_Validacao.docx). Traz o roteiro para instalar o projeto e reproduzir os experimentos de sessão, expiração e recuperação. O repositório já é público e está disponível sem convite.
-- [Resumo técnico em Markdown](docs/relatorio.md). Reúne as decisões de implementação e os resultados em uma leitura curta no GitHub.
 
 ## Instalação
 
@@ -114,7 +113,7 @@ O navegador mantém o UUID em `sessionStorage`. O Flask encaminha as operações
 | `CHECKPOINT_INTERVAL` | 10 | Segundos entre salvamentos |
 | `CHECKPOINT_PATH` | `data/checkpoint.json` na raiz do projeto | Arquivo usado na gravação e na restauração |
 
-Defina as variáveis antes de iniciar o servidor. No PowerShell use, por exemplo, `$env:PORT = '5001'`. No Linux/macOS use `PORT=5001 .venv/bin/python -m server.app`. Para o ensaio manual de queda, use timeout de 180 segundos e um arquivo de teste separado. O roteiro detalhado está na página 18 do [manual do grupo](docs/Manual_Servidor_Stateful.pdf).
+Defina as variáveis antes de iniciar o servidor. No PowerShell use, por exemplo, `$env:PORT = '5001'`. No Linux/macOS use `PORT=5001 .venv/bin/python -m server.app`. Para o ensaio manual de queda, use timeout de 180 segundos e um arquivo de teste separado. Siga as seções 6.2 a 7.3 do [manual de execução e validação](docs/Manual_Execucao_Validacao.docx) para preparar o checkpoint, interromper o processo e conferir a recuperação.
 
 ## Problemas comuns
 
